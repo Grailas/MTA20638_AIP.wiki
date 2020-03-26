@@ -1,4 +1,5 @@
-In order of priority
+In order of priority:
+
 A*
  - One sheep
 
